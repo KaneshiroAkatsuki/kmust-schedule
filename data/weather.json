@@ -1,22 +1,22 @@
 {
   "ok": true,
-  "snapshotGeneratedAt": "2026-12-20T00:57:25.218Z",
+  "snapshotGeneratedAt": "2026-12-20T06:18:54.378Z",
   "data": {
     "source": "百度地图天气",
     "location": "呈贡区",
-    "observedAt": "2026-12-20T07:50:00+08:00",
-    "fetchedAt": "2026-12-20T00:00:03.957Z",
+    "observedAt": "2026-12-20T13:50:00+08:00",
+    "fetchedAt": "2026-12-20T06:00:03.955Z",
     "current": {
       "condition": "多云",
-      "temperature": 4,
-      "feelsLike": 3,
-      "humidity": 89,
+      "temperature": 10,
+      "feelsLike": 9,
+      "humidity": 64,
       "precipitation": 0,
       "cloudCover": 60,
-      "visibility": 14700,
-      "airQualityIndex": 23,
-      "windDirection": "东风",
-      "windLevel": "2级"
+      "visibility": 19000,
+      "airQualityIndex": 26,
+      "windDirection": "北风",
+      "windLevel": "1级"
     },
     "today": {
       "high": 13,
@@ -25,61 +25,6 @@
       "conditionNight": "多云"
     },
     "hourly": [
-      {
-        "time": "2026-12-20T08:00:00+08:00",
-        "condition": "多云",
-        "temperature": 5,
-        "humidity": 88,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 71,
-        "windDirection": "东风",
-        "windLevel": "<3级"
-      },
-      {
-        "time": "2026-12-20T09:00:00+08:00",
-        "condition": "多云",
-        "temperature": 5,
-        "humidity": 85,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 72,
-        "windDirection": "东风",
-        "windLevel": "<3级"
-      },
-      {
-        "time": "2026-12-20T10:00:00+08:00",
-        "condition": "多云",
-        "temperature": 6,
-        "humidity": 82,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 73,
-        "windDirection": "东南风",
-        "windLevel": "<3级"
-      },
-      {
-        "time": "2026-12-20T11:00:00+08:00",
-        "condition": "多云",
-        "temperature": 6,
-        "humidity": 80,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 75,
-        "windDirection": "东南风",
-        "windLevel": "<3级"
-      },
-      {
-        "time": "2026-12-20T12:00:00+08:00",
-        "condition": "多云",
-        "temperature": 7,
-        "humidity": 76,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 72,
-        "windDirection": "南风",
-        "windLevel": "<3级"
-      },
       {
         "time": "2026-12-20T13:00:00+08:00",
         "condition": "多云",
