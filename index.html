@@ -1878,7 +1878,7 @@
 
       <div class="footer-bottom">
         <p>个人课表，非学校官方系统。上课安排以学院和任课教师通知为准。</p>
-        <span>@玉衡山科学院·KANESHIRO · 版本 <span id="footerVersion">4.2</span></span>
+        <span>@玉衡山科学院·KANESHIRO · 版本 <span id="footerVersion">4.3</span></span>
       </div>
     </div>
   </footer>
@@ -2238,8 +2238,8 @@
     const SECRET_KEY = 'kust-lab-admin-secret';
     const REMEMBERED_SECRET_KEY = 'kust-lab-remembered-admin-secret';
     // 发布规则：每次页面改动都要同时更新 SITE_VERSION 与 SITE_UPDATED_AT。
-    const SITE_VERSION = '4.2';
-    const SITE_UPDATED_AT = '2026-11-03T16:21:45+08:00';
+    const SITE_VERSION = '4.3';
+    const SITE_UPDATED_AT = '2026-12-21T09:21:23+08:00';
     const SYNC_INTERVAL_MS = 5 * 60 * 1000;
     const WEATHER_REFRESH_MS = 60 * 60 * 1000;
     const FETCH_TIMEOUT_MS = 8000;
@@ -3793,7 +3793,7 @@
         const detail = probability != null ? '降水 ' + probability + '%' : (Number.isFinite(rain) && rain > 0 ? '降水 ' + rain + 'mm' : itemCondition);
         const hourLabel = weatherHourLabel(item.time, index, weatherNow);
         return '<article class="hourly-item' + (hourLabel === '现在' ? ' is-now' : '') + '"><time datetime="' + esc(item.time) + '">' + esc(hourLabel) + '</time>' + weatherIconMarkup(itemCondition, '') + '<strong>' + (itemTemperature == null ? '--°' : itemTemperature + '°') + '</strong><small>' + esc(detail) + '</small></article>';
-      }).join('') : '<p class="weather-empty">百度暂未返回逐小时预报，当前天气仍可正常查看。</p>';
+      }).join('') : '<p class="weather-empty">逐小时预报暂缺。</p>';
 
       const dailyItems = Array.isArray(data.daily) ? data.daily.slice(0, 7) : [];
       daily.innerHTML = dailyItems.length ? dailyItems.map(function (item) {
@@ -3891,7 +3891,8 @@
       icon.className = 'weather-icon weather-symbol is-' + summary.kind;
       icon.innerHTML = WEATHER_ICONS[summary.kind] || WEATHER_ICONS.cloud;
       const observed = formatWeatherUpdatedAt(data.observedAt);
-      chip.title = summary.primary + (observed ? ' · ' + observed + '更新' : '') + (stale ? ' · 当前显示缓存，点击查看' : ' · 点击查看逐小时天气');
+      const detailHint = visibleWeatherHours(data.hourly).length ? '点击查看逐小时天气' : '逐小时预报暂缺，点击查看天气';
+      chip.title = summary.primary + (observed ? ' · ' + observed + '更新' : '') + (stale ? ' · 当前显示缓存，点击查看' : ' · ' + detailHint);
       renderWeatherDialog(state.weatherData);
     }
 

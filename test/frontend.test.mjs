@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { buildWeatherSnapshot } from '../scripts/update-weather-snapshot.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
@@ -1248,6 +1249,15 @@ test('weather is readable, cached locally and refreshed automatically or on dema
   assert.match(elements.hourlyWeather.innerHTML, /hourly-item/);
   assert.match(elements.dailyWeather.innerHTML, /daily-row/);
   elements.closeWeather.emit('click');
+  api.state.weatherData = {
+    ...cachedData,
+    hourly: [{ time: new Date(Date.now() - 3 * 60 * 60 * 1000).toISOString(), temperature: 1 }]
+  };
+  elements.weatherChip.emit('click');
+  assert.match(elements.hourlyWeather.innerHTML, /逐小时预报暂缺/);
+  assert.doesNotMatch(elements.hourlyWeather.innerHTML, /hourly-item/);
+  assert.match(elements.dailyWeather.innerHTML, /daily-row/);
+  elements.closeWeather.emit('click');
   assert.equal(elements.weatherDialog.open, false, 'close button should close the weather dialog');
   elements.weatherDialog.showModal();
   elements.weatherDialog.emit('cancel');
@@ -1316,7 +1326,8 @@ test('weather is readable, cached locally and refreshed automatically or on dema
 test('same-origin weather snapshot is valid and refreshed hourly without exposing credentials', () => {
   assert.equal(weatherSnapshot.ok, true);
   assert.equal(weatherSnapshot.data.location, '呈贡区');
-  assert.equal(weatherSnapshot.data.hourly.length, 24);
+  assert.ok(Array.isArray(weatherSnapshot.data.hourly));
+  assert.ok(weatherSnapshot.data.hourly.length <= 24);
   assert.equal(weatherSnapshot.data.daily.length, 7);
   assert.doesNotMatch(JSON.stringify(weatherSnapshot), /(?:api[_-]?key|authorization|bearer|secret)/i);
   assert.match(weatherWorkflow, /cron: "12 \* \* \* \*"/);
@@ -1325,7 +1336,32 @@ test('same-origin weather snapshot is valid and refreshed hourly without exposin
   assert.match(weatherWorkflow, /git add data\/weather\.json[\s\S]*?git push/);
   assert.match(weatherUpdateScript, /AbortSignal\.timeout\(20000\)/);
   assert.match(weatherUpdateScript, /attempt <= 3/);
-  assert.match(weatherUpdateScript, /data\.hourly\.length < 1/);
+
+});
+
+test('weather snapshot preserves valid partial data and rejects stale or malformed data', () => {
+  const now = new Date('2026-12-21T01:20:00Z');
+  const data = {
+    current: { temperature: 0, condition: '晴' },
+    daily: [{ date: '2026-12-21', high: 13, low: 0 }],
+    fetchedAt: '2026-12-21T01:00:00Z',
+    observedAt: '2026-12-21T00:50:00Z',
+    hourly: [{ time: '2026-12-21T00:00:00Z' }, { time: 'bad-time' }, { time: '2026-12-21T02:00:00Z' }]
+  };
+  const complete = buildWeatherSnapshot({ ok: true, data }, now);
+  assert.deepEqual(complete.data.hourly, [data.hourly[2]]);
+  const partial = buildWeatherSnapshot({ ok: true, data: { ...data, hourly: [] } }, now);
+  assert.deepEqual(partial.data.hourly, []);
+  assert.deepEqual(partial.data.current, data.current);
+  assert.deepEqual(partial.data.daily, data.daily);
+  assert.equal(partial.data.fetchedAt, data.fetchedAt);
+  for (const invalid of [
+    { daily: [] }, { daily: [{}] }, { hourly: null },
+    { current: {} }, { stale: true }, { fetchedAt: '2026-12-20T10:00:00Z' },
+    { observedAt: '2026-12-20T10:00:00Z' }, { fetchedAt: 'bad-time' }
+  ]) {
+    assert.throws(() => buildWeatherSnapshot({ ok: true, data: { ...data, ...invalid } }, now), /weather payload/);
+  }
 });
 
 test('foldable and phone breakpoints avoid narrow side columns', () => {
