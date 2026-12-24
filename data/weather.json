@@ -1,21 +1,21 @@
 {
   "ok": true,
-  "snapshotGeneratedAt": "2026-12-24T18:43:57.468Z",
+  "snapshotGeneratedAt": "2026-12-24T23:27:13.747Z",
   "data": {
     "source": "百度地图天气",
     "location": "呈贡区",
-    "observedAt": "2026-12-25T01:50:00+08:00",
-    "fetchedAt": "2026-12-24T18:00:49.494Z",
+    "observedAt": "2026-12-25T06:50:00+08:00",
+    "fetchedAt": "2026-12-24T23:00:49.477Z",
     "current": {
       "condition": "多云",
-      "temperature": 10,
-      "feelsLike": 9,
-      "humidity": 72,
+      "temperature": 6,
+      "feelsLike": 4,
+      "humidity": 89,
       "precipitation": 0,
       "cloudCover": 60,
-      "visibility": 21400,
-      "airQualityIndex": 48,
-      "windDirection": "东北风",
+      "visibility": 11500,
+      "airQualityIndex": 50,
+      "windDirection": "东风",
       "windLevel": "2级"
     },
     "today": {
@@ -25,61 +25,6 @@
       "conditionNight": "小雨"
     },
     "hourly": [
-      {
-        "time": "2026-12-25T02:00:00+08:00",
-        "condition": "多云",
-        "temperature": 11,
-        "humidity": 90,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 79,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-25T03:00:00+08:00",
-        "condition": "多云",
-        "temperature": 10,
-        "humidity": 91,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 73,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-25T04:00:00+08:00",
-        "condition": "多云",
-        "temperature": 10,
-        "humidity": 92,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 68,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-25T05:00:00+08:00",
-        "condition": "多云",
-        "temperature": 9,
-        "humidity": 93,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 63,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-25T06:00:00+08:00",
-        "condition": "多云",
-        "temperature": 9,
-        "humidity": 92,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 68,
-        "windDirection": "东南风",
-        "windLevel": "4~5级"
-      },
       {
         "time": "2026-12-25T07:00:00+08:00",
         "condition": "多云",
@@ -283,6 +228,61 @@
         "condition": "阴",
         "temperature": 7,
         "humidity": 93,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 100,
+        "windDirection": "南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2026-12-26T02:00:00+08:00",
+        "condition": "阴",
+        "temperature": 7,
+        "humidity": 94,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 100,
+        "windDirection": "南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2026-12-26T03:00:00+08:00",
+        "condition": "阴",
+        "temperature": 7,
+        "humidity": 94,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 100,
+        "windDirection": "南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2026-12-26T04:00:00+08:00",
+        "condition": "阴",
+        "temperature": 6,
+        "humidity": 95,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 100,
+        "windDirection": "南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2026-12-26T05:00:00+08:00",
+        "condition": "阴",
+        "temperature": 6,
+        "humidity": 96,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 100,
+        "windDirection": "南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2026-12-26T06:00:00+08:00",
+        "condition": "阴",
+        "temperature": 5,
+        "humidity": 95,
         "precipitation": 0,
         "precipitationProbability": 0,
         "cloudCover": 100,
