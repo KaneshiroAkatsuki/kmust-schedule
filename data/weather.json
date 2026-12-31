@@ -1,118 +1,30 @@
 {
   "ok": true,
-  "snapshotGeneratedAt": "2026-12-31T10:54:08.699Z",
+  "snapshotGeneratedAt": "2026-12-31T18:44:39.701Z",
   "data": {
     "source": "百度地图天气",
     "location": "呈贡区",
-    "observedAt": "2026-12-31T17:50:00+08:00",
-    "fetchedAt": "2026-12-31T10:00:38.725Z",
+    "observedAt": "2027-01-01T01:50:00+08:00",
+    "fetchedAt": "2026-12-31T18:00:38.727Z",
     "current": {
       "condition": "多云",
-      "temperature": 20,
-      "feelsLike": 17,
-      "humidity": 20,
+      "temperature": 11,
+      "feelsLike": 10,
+      "humidity": 57,
       "precipitation": 0,
       "cloudCover": 60,
-      "visibility": 22200,
-      "airQualityIndex": 30,
-      "windDirection": "西南风",
-      "windLevel": "4级"
+      "visibility": 25700,
+      "airQualityIndex": 20,
+      "windDirection": "南风",
+      "windLevel": "1级"
     },
     "today": {
-      "high": 21,
+      "high": 16,
       "low": 6,
       "conditionDay": "多云",
       "conditionNight": "多云"
     },
     "hourly": [
-      {
-        "time": "2026-12-31T18:00:00+08:00",
-        "condition": "多云",
-        "temperature": 19,
-        "humidity": 36,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "西南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-31T19:00:00+08:00",
-        "condition": "多云",
-        "temperature": 17,
-        "humidity": 39,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "西南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2026-12-31T20:00:00+08:00",
-        "condition": "多云",
-        "temperature": 16,
-        "humidity": 43,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "西南风",
-        "windLevel": "3~4级"
-      },
-      {
-        "time": "2026-12-31T21:00:00+08:00",
-        "condition": "多云",
-        "temperature": 14,
-        "humidity": 49,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "西南风",
-        "windLevel": "3~4级"
-      },
-      {
-        "time": "2026-12-31T22:00:00+08:00",
-        "condition": "多云",
-        "temperature": 13,
-        "humidity": 56,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "西南风",
-        "windLevel": "3~4级"
-      },
-      {
-        "time": "2026-12-31T23:00:00+08:00",
-        "condition": "多云",
-        "temperature": 11,
-        "humidity": 63,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 10,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2027-01-01T00:00:00+08:00",
-        "condition": "多云",
-        "temperature": 11,
-        "humidity": 66,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 11,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
-      {
-        "time": "2027-01-01T01:00:00+08:00",
-        "condition": "多云",
-        "temperature": 11,
-        "humidity": 69,
-        "precipitation": 0,
-        "precipitationProbability": 0,
-        "cloudCover": 13,
-        "windDirection": "南风",
-        "windLevel": "4~5级"
-      },
       {
         "time": "2027-01-01T02:00:00+08:00",
         "condition": "多云",
@@ -132,7 +44,7 @@
         "precipitation": 0,
         "precipitationProbability": 0,
         "cloudCover": 22,
-        "windDirection": "西南风",
+        "windDirection": "南风",
         "windLevel": "4~5级"
       },
       {
@@ -165,8 +77,8 @@
         "precipitation": 0,
         "precipitationProbability": 0,
         "cloudCover": 36,
-        "windDirection": "西南风",
-        "windLevel": "4~5级"
+        "windDirection": "南风",
+        "windLevel": "3~4级"
       },
       {
         "time": "2027-01-01T07:00:00+08:00",
@@ -176,7 +88,7 @@
         "precipitation": 0,
         "precipitationProbability": 0,
         "cloudCover": 36,
-        "windDirection": "西南风",
+        "windDirection": "南风",
         "windLevel": "4~5级"
       },
       {
@@ -199,7 +111,7 @@
         "precipitationProbability": 0,
         "cloudCover": 30,
         "windDirection": "南风",
-        "windLevel": "4~5级"
+        "windLevel": "3~4级"
       },
       {
         "time": "2027-01-01T10:00:00+08:00",
@@ -238,12 +150,12 @@
         "time": "2027-01-01T13:00:00+08:00",
         "condition": "多云",
         "temperature": 13,
-        "humidity": 63,
+        "humidity": 64,
         "precipitation": 0,
         "precipitationProbability": 0,
         "cloudCover": 13,
         "windDirection": "南风",
-        "windLevel": "4~5级"
+        "windLevel": "3~4级"
       },
       {
         "time": "2027-01-01T14:00:00+08:00",
@@ -263,9 +175,9 @@
         "humidity": 59,
         "precipitation": 0,
         "precipitationProbability": 0,
-        "cloudCover": 32,
+        "cloudCover": 34,
         "windDirection": "南风",
-        "windLevel": "4~5级"
+        "windLevel": "3~4级"
       },
       {
         "time": "2027-01-01T16:00:00+08:00",
@@ -274,24 +186,111 @@
         "humidity": 59,
         "precipitation": 0,
         "precipitationProbability": 0,
-        "cloudCover": 54,
+        "cloudCover": 56,
         "windDirection": "西南风",
         "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T17:00:00+08:00",
+        "condition": "多云",
+        "temperature": 16,
+        "humidity": 60,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T18:00:00+08:00",
+        "condition": "多云",
+        "temperature": 15,
+        "humidity": 56,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T19:00:00+08:00",
+        "condition": "多云",
+        "temperature": 14,
+        "humidity": 53,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T20:00:00+08:00",
+        "condition": "多云",
+        "temperature": 13,
+        "humidity": 50,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T21:00:00+08:00",
+        "condition": "多云",
+        "temperature": 13,
+        "humidity": 58,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "3~4级"
+      },
+      {
+        "time": "2027-01-01T22:00:00+08:00",
+        "condition": "多云",
+        "temperature": 13,
+        "humidity": 65,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2027-01-01T23:00:00+08:00",
+        "condition": "多云",
+        "temperature": 13,
+        "humidity": 74,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2027-01-02T00:00:00+08:00",
+        "condition": "多云",
+        "temperature": 12,
+        "humidity": 76,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "4~5级"
+      },
+      {
+        "time": "2027-01-02T01:00:00+08:00",
+        "condition": "多云",
+        "temperature": 11,
+        "humidity": 79,
+        "precipitation": 0,
+        "precipitationProbability": 0,
+        "cloudCover": 80,
+        "windDirection": "西南风",
+        "windLevel": "4~5级"
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-31",
-        "week": "星期四",
-        "high": 21,
-        "low": 6,
-        "conditionDay": "多云",
-        "conditionNight": "多云",
-        "windDirectionDay": "西南风",
-        "windDirectionNight": "东南风",
-        "windLevelDay": "3~4级",
-        "windLevelNight": "3~4级"
-      },
       {
         "date": "2027-01-01",
         "week": "星期五",
@@ -362,6 +361,18 @@
         "windDirectionDay": "东风",
         "windDirectionNight": "东南风",
         "windLevelDay": "<3级",
+        "windLevelNight": "<3级"
+      },
+      {
+        "date": "2027-01-07",
+        "week": "星期四",
+        "high": 9,
+        "low": 2,
+        "conditionDay": "多云",
+        "conditionNight": "多云",
+        "windDirectionDay": "西南风",
+        "windDirectionNight": "南风",
+        "windLevelDay": "3~4级",
         "windLevelNight": "<3级"
       }
     ],
